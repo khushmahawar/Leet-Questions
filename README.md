@@ -138,12 +138,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/khushmahawar/Leet-Questions/tree/master/0037-sudoku-solver) |
+| [0567-permutation-in-string](https://github.com/khushmahawar/Leet-Questions/tree/master/0567-permutation-in-string) |
 | [0740-delete-and-earn](https://github.com/khushmahawar/Leet-Questions/tree/master/0740-delete-and-earn) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/khushmahawar/Leet-Questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/khushmahawar/Leet-Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Sliding Window
 |  |
 | ------- |
+| [0567-permutation-in-string](https://github.com/khushmahawar/Leet-Questions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/khushmahawar/Leet-Questions/tree/master/0643-maximum-average-subarray-i) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/khushmahawar/Leet-Questions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/khushmahawar/Leet-Questions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/khushmahawar/Leet-Questions/tree/master/0011-container-with-most-water) |
+| [0567-permutation-in-string](https://github.com/khushmahawar/Leet-Questions/tree/master/0567-permutation-in-string) |
 ## Greedy
 |  |
 | ------- |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/khushmahawar/Leet-Questions/tree/master/0079-word-search) |
 | [0091-decode-ways](https://github.com/khushmahawar/Leet-Questions/tree/master/0091-decode-ways) |
 | [0257-binary-tree-paths](https://github.com/khushmahawar/Leet-Questions/tree/master/0257-binary-tree-paths) |
+| [0567-permutation-in-string](https://github.com/khushmahawar/Leet-Questions/tree/master/0567-permutation-in-string) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/khushmahawar/Leet-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Segment Tree
 |  |
