@@ -154,10 +154,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/khushmahawar/Leet-Questions/tree/master/0011-container-with-most-water) |
 | [0567-permutation-in-string](https://github.com/khushmahawar/Leet-Questions/tree/master/0567-permutation-in-string) |
+| [0680-valid-palindrome-ii](https://github.com/khushmahawar/Leet-Questions/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/khushmahawar/Leet-Questions/tree/master/0011-container-with-most-water) |
+| [0680-valid-palindrome-ii](https://github.com/khushmahawar/Leet-Questions/tree/master/0680-valid-palindrome-ii) |
 ## String
 |  |
 | ------- |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/khushmahawar/Leet-Questions/tree/master/0091-decode-ways) |
 | [0257-binary-tree-paths](https://github.com/khushmahawar/Leet-Questions/tree/master/0257-binary-tree-paths) |
 | [0567-permutation-in-string](https://github.com/khushmahawar/Leet-Questions/tree/master/0567-permutation-in-string) |
+| [0680-valid-palindrome-ii](https://github.com/khushmahawar/Leet-Questions/tree/master/0680-valid-palindrome-ii) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/khushmahawar/Leet-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 ## Segment Tree
 |  |
